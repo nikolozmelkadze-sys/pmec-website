@@ -4,10 +4,10 @@
   <text x="0" y="52"
         font-family="Georgia, 'Times New Roman', serif"
         font-size="52" font-weight="bold"
-        fill="#D4A843"
+        fill="#F2C661"
         letter-spacing="-2">PMEC</text>
   <!-- Thin gold rule -->
-  <line x1="0" y1="60" x2="188" y2="60" stroke="#D4A843" stroke-width="1" opacity="0.5"/>
+  <line x1="0" y1="60" x2="188" y2="60" stroke="#F2C661" stroke-width="1" opacity="0.5"/>
   <!-- Tagline -->
   <text x="1" y="75"
         font-family="Arial, Helvetica, sans-serif"

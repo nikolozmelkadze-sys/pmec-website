@@ -15,6 +15,7 @@ GitHub Pages builds from `main`, root directory. Push to `main` and the site reb
 | `sitemap.xml` | Submitted to Google Search Console. Add every new page here. |
 | `robots.txt` | Allows all crawlers, points at the sitemap. |
 | `logo.svg`, `logo.png`, `logo-monogram.svg`, `logo-wordmark.svg`, `logo-icon-wordmark.svg` | Brand marks. `logo.svg` is the one the site uses; the rest are variants kept for print and social. |
+| `landscape.svg` | Drawn mountain landscape behind the hero, the programme cards and the process band. |
 | `og-image.png` | 1200x630 social sharing card. |
 | `trainer.jpg` | Trainer photograph. |
 
